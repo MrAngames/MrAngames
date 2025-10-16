@@ -7,11 +7,12 @@ Welcome to my GitHub profile!
 ## 🧑 About Me
 
 - 15 y.o
+- 🏫 Student of Yandex Lyceum
 - 🚀 Linux enthusiast (Arch + Hyprland power user)
 - 🐟 Fish shell devotee
-- ⚡ Physics & math lover (8th grade graduate)
+- ⚡ Physics & math lover
 - 🎮 Indie game aficionado  
-  *Undertale, Deltarune, Celeste, To the Moon, Portal 2, OneShot, Milk Outside…*
+  *Undertale, Deltarune, Celeste, To the Moon, Portal 2, OneShot, Clair Obscur Expedition 33*
 - 📰 Follower of liberal ideas
 - 😶‍🌫️ Introvert by nature
 
